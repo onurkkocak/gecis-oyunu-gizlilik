@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geçiş Oyunu — Gizlilik Politikası</title>
+<style>
+  :root {
+    --zemin: #10160D;
+    --yuzey: #1B2416;
+    --cizgi: #33402C;
+    --metin: #EEF1EA;
+    --soluk: #8B978A;
+    --vurgu: #D9A441;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 80px;
+    background: var(--zemin);
+    color: var(--metin);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cizgi);
+    color: var(--vurgu);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  .tarih { color: var(--soluk); font-size: 14px; margin-bottom: 32px; }
+  p, li { color: var(--metin); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--vurgu); }
+  .kutu {
+    background: var(--yuzey);
+    border: 1px solid var(--cizgi);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 20px 0;
+  }
+  .kutu p:first-child { margin-top: 0; }
+  .kutu p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--cizgi); vertical-align: top; }
+  th { color: var(--soluk); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+  footer { margin-top: 48px; color: var(--soluk); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Geçiş Oyunu — Gizlilik Politikası</h1>
+<p class="tarih">Son güncelleme: 8 Ağustos 2026</p>
+
+<p>
+  Bu politika, <strong>Geçiş Oyunu</strong> (paket adı
+  <code>com.gecisoyunu.gecis_oyunu</code>) mobil uygulamasının hangi verileri
+  topladığını, bunları neden işlediğini ve nasıl silebileceğinizi açıklar.
+</p>
+
+<h2>Toplanan veriler</h2>
+
+<table>
+  <tr><th>Veri</th><th>Neden</th><th>Ne zaman</th></tr>
+  <tr>
+    <td>E-posta adresi</td>
+    <td>Hesabınızı tanımlamak ve cihaz değiştirdiğinizde ilerlemenizi korumak</td>
+    <td>Google veya Apple ile giriş yaparsanız</td>
+  </tr>
+  <tr>
+    <td>Görünen ad ve mahlas</td>
+    <td>Liderlik tablosunda ve rakibinize gösterilir</td>
+    <td>Giriş yaptığınızda</td>
+  </tr>
+  <tr>
+    <td>Oyun içi ilerleme<br>(maç geçmişi, galibiyet sayısı, coin bakiyesi)</td>
+    <td>Skor, istatistik ve haftalık liderlik</td>
+    <td>Rakiple oynadığınızda</td>
+  </tr>
+  <tr>
+    <td>Reklam kimliği (Advertising ID)</td>
+    <td>Reklam gösterimi ve kötüye kullanım önleme — Google AdMob tarafından</td>
+    <td>Reklam gösterildiğinde</td>
+  </tr>
+  <tr>
+    <td>Satın alma kaydı</td>
+    <td>Satın aldığınız coin'i hesabınıza yazmak</td>
+    <td>Uygulama içi satın alma yaparsanız</td>
+  </tr>
+</table>
+
+<div class="kutu">
+  <p>
+    <strong>Misafir olarak oynarsanız</strong> e-posta adresiniz istenmez ve
+    saklanmaz. Misafir hesabı yalnızca tek kişilik antrenman moduna erişir;
+    rakiple oynamak, liderlik tablosuna girmek ve coin kazanmak giriş gerektirir.
+  </p>
+</div>
+
+<h2>Toplanmayan veriler</h2>
+
+<p>Uygulama şunlara <strong>erişmez ve bunları toplamaz</strong>:</p>
+<ul>
+  <li>Konum bilgisi</li>
+  <li>Rehber, kişiler veya çağrı kayıtları</li>
+  <li>Fotoğraflar, kamera veya mikrofon</li>
+  <li>SMS veya diğer uygulamalardaki veriler</li>
+  <li>Ödeme kartı bilgileri — ödemeyi tamamen Google Play işler, kart
+      bilgileriniz bize hiçbir zaman ulaşmaz</li>
+</ul>
+<p>
+  Uygulama, internet erişimi dışında Android izni talep etmez.
+</p>
+
+<h2>Verilerin paylaşıldığı üçüncü taraflar</h2>
+
+<ul>
+  <li>
+    <strong>Supabase</strong> — hesap ve oyun verileri burada saklanır
+    (sunucular Avrupa Birliği'nde).
+    <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Gizlilik politikası</a>
+  </li>
+  <li>
+    <strong>Google AdMob</strong> — reklam gösterimi.
+    <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Reklam politikası</a>
+  </li>
+  <li>
+    <strong>Google Play Hizmetleri / Play Faturalandırma</strong> — giriş ve
+    uygulama içi satın alma.
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Gizlilik politikası</a>
+  </li>
+  <li>
+    <strong>Apple</strong> — yalnızca Apple ile giriş kullanılırsa.
+    <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Gizlilik politikası</a>
+  </li>
+</ul>
+
+<p>
+  Verileriniz bunların dışında kimseyle paylaşılmaz, satılmaz ve pazarlama
+  amacıyla kiralanmaz.
+</p>
+
+<h2>Reklamlar</h2>
+
+<p>
+  Uygulama Google AdMob üzerinden reklam gösterir. AdMob, ilgi alanlarınıza
+  uygun reklam sunmak için cihazınızın reklam kimliğini kullanabilir.
+</p>
+<p>
+  Kişiselleştirilmiş reklamları kapatmak isterseniz: Android cihazınızda
+  <em>Ayarlar → Google → Reklamlar</em> bölümünden reklam kimliğinizi
+  sıfırlayabilir veya kişiselleştirmeyi devre dışı bırakabilirsiniz. Avrupa
+  Birliği'nde bulunuyorsanız uygulama ilk açılışta size ayrıca onay soracaktır.
+</p>
+
+<h2>Çocukların gizliliği</h2>
+
+<p>
+  Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan
+  veri toplamaz. 13 yaşından küçük bir çocuğa ait veri topladığımızı fark
+  edersek siler ve talep üzerine ebeveyni bilgilendiririz.
+</p>
+
+<h2>Verilerinizi silme</h2>
+
+<div class="kutu">
+  <p>
+    Hesabınızın ve tüm verilerinizin silinmesini istiyorsanız
+    <a href="mailto:onurkocak1636@gmail.com?subject=Ge%C3%A7i%C5%9F%20Oyunu%20hesap%20silme%20talebi">onurkocak1636@gmail.com</a>
+    adresine, hesabınızda kayıtlı e-posta adresinden yazın.
+  </p>
+  <p>
+    Adımların tamamı ve silinen/saklanan veri listesi için:
+    <a href="./hesap-silme.html"><strong>Hesap Silme Talebi</strong></a> sayfası.
+  </p>
+  <p>
+    Talebiniz <strong>30 gün içinde</strong> yerine getirilir. Hesabınızla
+    birlikte profiliniz, mahlasınız, maç geçmişiniz, coin bakiyeniz ve coin
+    işlem kayıtlarınız kalıcı olarak silinir. Silme işlemi geri alınamaz ve
+    satın alınmış coin'ler iade edilmez.
+  </p>
+</div>
+
+<p>
+  Ayrıca hangi verilerinizin saklandığını öğrenme, düzeltilmesini isteme ve
+  işlenmesine itiraz etme hakkınız vardır. Bu talepler için de aynı adrese
+  yazabilirsiniz.
+</p>
+
+<h2>Verilerin saklanma süresi</h2>
+
+<p>
+  Hesap ve oyun verileriniz, siz silme talebinde bulunana kadar saklanır.
+  Antrenman modundaki deneme kayıtları yalnızca istatistik amaçlıdır ve hesabınız
+  silindiğinde birlikte silinir.
+</p>
+
+<h2>Güvenlik</h2>
+
+<p>
+  Verileriniz şifreli bağlantı (HTTPS) üzerinden iletilir ve satır düzeyinde
+  erişim kuralları (Row Level Security) ile korunur — bir kullanıcı başka bir
+  kullanıcının verisine erişemez. Buna rağmen internet üzerinden yapılan hiçbir
+  aktarımın %100 güvenli olduğu garanti edilemez.
+</p>
+
+<h2>Bu politikadaki değişiklikler</h2>
+
+<p>
+  Politika değişirse bu sayfa güncellenir ve yukarıdaki "son güncelleme" tarihi
+  değiştirilir. Önemli değişikliklerde uygulama içinde ayrıca bilgilendirme
+  yapılır.
+</p>
+
+<h2>İletişim</h2>
+
+<p>
+  Sorularınız için:
+  <a href="mailto:onurkocak1636@gmail.com">onurkocak1636@gmail.com</a>
+</p>
+
+<footer>
+  Geçiş Oyunu · Bu sayfa uygulamanın Google Play gizlilik politikası
+  bağlantısıdır.
+</footer>
+
+</main>
+</body>
+</html>
